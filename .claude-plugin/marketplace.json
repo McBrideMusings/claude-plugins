@@ -7,15 +7,5 @@
   "metadata": {
     "description": "Personal Claude Code plugin marketplace for McBrideMusings."
   },
-  "plugins": [
-    {
-      "name": "claude-drop",
-      "source": {
-        "source": "github",
-        "repo": "McBrideMusings/claude-drop"
-      },
-      "description": "Tailscale-backed file fetching across SSH boundaries — transparently pulls SSH-client-side paths into the remote Claude Code session via Taildrop",
-      "keywords": ["tailscale", "ssh", "taildrop", "file-sync", "remote"]
-    }
-  ]
+  "plugins": []
 }
