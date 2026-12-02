@@ -20,7 +20,6 @@ Then install any plugin from it:
 
 | Plugin | Source | Description |
 | --- | --- | --- |
-| [`claude-drop`](https://github.com/McBrideMusings/claude-drop) | `McBrideMusings/claude-drop` | Tailscale-backed file fetching across SSH boundaries. |
 
 ## Adding a plugin
 
